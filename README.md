@@ -32,9 +32,10 @@ pip install -e .
 
 ## Usage
 
-Start Downloader with:
+Run these commands in PowerShell:
 
 ```powershell
+cd C:\Users\user\.cline\data\workspaces\chat\downloader
 python -m downloader start
 ```
 
