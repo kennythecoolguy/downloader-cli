@@ -2,7 +2,7 @@
 
 A simple YouTube downloader that works directly from your terminal.
 
-I made this project with Python to make downloading videos and audio easier. You just enter a link, choose your preferred quality and format, and let it do its thing.
+I made this project with Python to make downloading videos and audio easier. Enter a link, choose your preferred quality and format, and let it do its thing.
 
 ## Features
 
@@ -24,7 +24,7 @@ git clone https://github.com/YOUR_USERNAME/downloader-cli.git
 cd downloader-cli
 ```
 
-Install the dependencies:
+Install the project:
 
 ```bash
 pip install -e .
@@ -32,13 +32,13 @@ pip install -e .
 
 ## Usage
 
-Start the downloader:
+Start Downloader with:
 
-```bash
+```powershell
 python -m downloader start
 ```
 
-Once it starts, follow the instructions in the terminal to download your video or audio.
+Follow the instructions in the terminal to download your video or audio.
 
 ## Requirements
 
@@ -51,11 +51,5 @@ Once it starts, follow the instructions in the terminal to download your video o
 - yt-dlp
 - Rich
 - Questionary
-
-## License
-
-MIT License.
-
----
 
 Made with Python.
