@@ -1,17 +1,19 @@
 # Downloader CLI
 
-A simple YouTube downloader that runs directly in your terminal.
+A simple YouTube downloader that works directly from your terminal.
 
-I built this project with Python to make downloading videos and audio straightforward. No complicated interface, just a few prompts and you're good to go.
+I made this project with Python to make downloading videos and audio easier. You just enter a link, choose your preferred quality and format, and let it do its thing.
 
 ## Features
 
-- Download videos as MP4
-- Extract audio as MP3
-- Choose video and audio quality
-- Preview video information before downloading
-- Choose where your files are saved
-- Live download progress in the terminal
+- Download videos in MP4
+- Extract audio in MP3
+- Choose video resolution
+- Choose audio quality
+- View video information before downloading
+- Pick your own download folder
+- Live download progress
+- Interactive terminal interface
 
 ## Installation
 
@@ -22,7 +24,7 @@ git clone https://github.com/YOUR_USERNAME/downloader-cli.git
 cd downloader-cli
 ```
 
-Install the project:
+Install the dependencies:
 
 ```bash
 pip install -e .
@@ -30,17 +32,17 @@ pip install -e .
 
 ## Usage
 
-Run Downloader:
+Start the downloader:
 
 ```bash
-python -m downloader
+python -m downloader start
 ```
 
-Enter a YouTube URL, choose your preferred format and quality, and select where you want the file saved.
+Once it starts, follow the instructions in the terminal to download your video or audio.
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.10 or newer
 - FFmpeg (recommended)
 
 ## Built with
@@ -56,4 +58,4 @@ MIT License.
 
 ---
 
-A small project made to keep things simple.
+Made with Python.
