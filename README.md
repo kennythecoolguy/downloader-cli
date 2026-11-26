@@ -1,56 +1,62 @@
-# Downloader CLI
+# Downloader
 
-A simple YouTube downloader that works directly from your terminal.
-
-I made this project with Python to make downloading videos and audio easier. Enter a link, choose your preferred quality and format, and let it do its thing.
+A simple interactive YouTube video and audio downloader built with Python.
 
 ## Features
 
-- Download videos in MP4
-- Extract audio in MP3
-- Choose video resolution
-- Choose audio quality
-- View video information before downloading
-- Pick your own download folder
-- Live download progress
+- Download YouTube videos
+- Download audio
+- Choose download quality
 - Interactive terminal interface
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/downloader-cli.git
-cd downloader-cli
-```
-
-Install the project:
-
-```bash
-pip install -e .
-```
-
-## Usage
-
-Run these commands in PowerShell:
-
-```powershell
-cd C:\Users\user\.cline\data\workspaces\chat\downloader
-python -m downloader start
-```
-
-Follow the instructions in the terminal to download your video or audio.
+- Progress display
+- Clean and simple CLI
 
 ## Requirements
 
-- Python 3.10 or newer
-- FFmpeg (recommended)
+- Python 3.9 or newer
+- FFmpeg (handled through `imageio-ffmpeg`)
 
-## Built with
+## Installation
 
-- Python
+1. Download or clone this repository
+2. Open PowerShell inside the project folder (the folder containing `pyproject.toml`)
+3. Run:
+
+```powershell
+py -m pip install .
+```
+
+Wait for the installation to finish.
+
+## Usage
+
+Once installed, open PowerShell anywhere and run:
+
+```powershell
+downloader start
+```
+
+That's it. The interactive downloader will launch.
+
+## Help
+
+To see available commands and options:
+
+```powershell
+downloader --help
+```
+
+## Updating
+
+To install a newer version, open PowerShell inside the updated project folder and run:
+
+```powershell
+py -m pip install .
+```
+
+## Dependencies
+
 - yt-dlp
 - Rich
 - Questionary
-
-Made with Python.
+- imageio-ffmpeg
